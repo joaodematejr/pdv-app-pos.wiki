@@ -64,8 +64,3 @@ val Black = Color(0xFF212121)
 
 ---
 
-## 🌓 Suporte ao Modo Escuro
-
-O tema do aplicativo pode ser adaptado facilmente para o modo escuro. Certifique-se de criar versões equivalentes dessas cores com bom contraste e legibilidade no modo escuro.
-
----
