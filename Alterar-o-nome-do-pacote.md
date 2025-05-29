@@ -13,3 +13,6 @@ Cada comerciante deve ter seu **applicationId** único para uso no Firebase.
 defaultConfig {
     applicationId "com.joaosilva.pdv"
 }
+
+Atualize também no Firebase e baixe o novo google-services.json
+
