@@ -69,9 +69,3 @@ val Black = Color(0xFF212121)
 O tema do aplicativo pode ser adaptado facilmente para o modo escuro. Certifique-se de criar versões equivalentes dessas cores com bom contraste e legibilidade no modo escuro.
 
 ---
-
-## ✅ Boas Práticas
-
-- Evite exagero de cores. Mantenha o foco na funcionalidade.
-- Teste acessibilidade (contraste mínimo AA/AAA).
-- Use cores consistentes para feedback visual (sucesso, erro, alerta).
