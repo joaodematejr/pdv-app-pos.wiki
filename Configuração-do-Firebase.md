@@ -1,6 +1,8 @@
 Regra inicial 
 
 
+`
+***
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -15,3 +17,4 @@ service cloud.firestore {
     }
   }
 }
+`
